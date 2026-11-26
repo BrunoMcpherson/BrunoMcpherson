@@ -64,14 +64,7 @@ Desenvolvedor focado em **Engenharia de Software, Inteligência Artificial Aplic
 ## 📊 Estatísticas no GitHub
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=BrunoMcpherson&show_icons=true&count_private=true&theme=radical" alt="Estatísticas do GitHub" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BrunoMcpherson&layout=compact&theme=radical" alt="Linguagens mais usadas" />
-</p>
-
-<p align="left">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=BrunoMcpherson&theme=radical&locale=pt_BR" alt="GitHub Streak" />
-  </a>
+  <img src="./github-metrics.svg" alt="Métricas e Estatísticas do GitHub" />
 </p>
 
 ---
